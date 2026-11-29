@@ -1,3 +1,4 @@
+.PHONY: up-dev build-dev down-dev logs-dev make-migrations-dev migrate-dev shell-dev
 up-dev:
 	docker compose -f ./docker/docker-compose.dev.yaml up -d
 
