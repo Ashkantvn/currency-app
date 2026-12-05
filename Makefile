@@ -1,4 +1,4 @@
-.PHONY: up-dev build-dev down-dev logs-dev make-migrations-dev migrate-dev shell-dev
+.PHONY: up-dev build-dev down-dev logs-dev make-migrations-dev migrate-dev shell-dev start-app-dev
 up-dev:
 	docker compose -f ./docker/docker-compose.dev.yaml up -d
 
@@ -19,3 +19,6 @@ migrate-dev:
 
 shell-dev:
 	docker compose -f ./docker/docker-compose.dev.yaml exec web python manage.py shell
+
+start-app-dev:
+	docker compose -f ./docker/docker-compose.dev.yaml exec web python manage.py startapp $(app-name) 
