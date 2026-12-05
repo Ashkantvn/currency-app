@@ -1,5 +1,8 @@
 # ADR 004: Use Bootstrap for Frontend Styling and Responsive Design
 
+## Status
+Accepted  
+
 ## Context
 The project requires a responsive and user-friendly interface that works across different screen sizes and devices. Developing a consistent layout and reusable UI components from scratch would increase development time and complexity.
 

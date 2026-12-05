@@ -1,5 +1,8 @@
 # ADR 001: Use Django as the Backend Framework
 
+## Status
+Accepted  
+
 ## Context
 The project requires a backend framework to manage application logic, communicate with external APIs, and handle market data.
 
