@@ -1,5 +1,8 @@
 # ADR 002: Use PostgreSQL as the Primary Database
 
+## Status
+Accepted  
+
 ## Context
 The project requires a reliable and scalable database to support more advanced cryptocurrency-related data storage, user authentication, and future application updates and enhancements.
 

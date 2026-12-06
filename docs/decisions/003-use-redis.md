@@ -1,5 +1,8 @@
 # ADR 003: Use Redis for Caching and Temporary Data Storage
 
+## Status
+Accepted   
+
 ## Context
 Some data remains relatively stable, changes infrequently, or is requested repeatedly. Caching this data can reduce unnecessary API requests, improve response times, and help manage API rate limits.
 
